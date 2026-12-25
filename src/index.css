@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-ivory font-sans antialiased; color: #3b2b20; }
+  h1, h2, h3 { @apply font-display; }
+  :focus-visible { outline: 2px solid #D5AC55; outline-offset: 2px; }
+}
+@layer components {
+  .card { @apply rounded-card bg-warm shadow-card border border-wood/10; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-colors disabled:opacity-60; }
+  .btn-primary { @apply btn bg-forest text-warm hover:bg-forest-700; }
+  .btn-gold { @apply btn bg-gold text-forest-900 hover:brightness-95; }
+  .btn-ghost { @apply btn border border-wood/20 text-wood hover:bg-wood-soft; }
+  .input { @apply w-full rounded-lg border border-wood/25 bg-warm px-3 py-2 text-sm placeholder:text-wood/50 focus:border-forest; }
+}
+
+@layer components {
+  .nav-link { @apply relative px-1 py-2 text-sm font-medium text-wood transition-colors hover:text-forest; }
+  .nav-link.active { @apply text-forest; }
+  .nav-link.active::after { content: ''; @apply absolute inset-x-0 -bottom-px h-0.5 rounded bg-gold; }
+  .chip { @apply inline-flex items-center rounded-full bg-wood/10 px-2.5 py-0.5 text-xs text-wood; }
+  .tab { @apply rounded-full px-4 py-1.5 text-sm font-medium text-wood transition-colors hover:bg-wood-soft; }
+  .tab.active { @apply bg-forest text-warm hover:bg-forest; }
+}
