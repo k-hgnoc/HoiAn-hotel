@@ -1,3 +1,4 @@
+
 # Hội An Family Hotel – Hệ thống quản lý khách sạn
 
 > Ứng dụng web quản lý khách sạn gia đình tại Hội An: đặt phòng online, vận hành lễ tân – buồng phòng – bếp – phục vụ, hóa đơn thanh toán, báo cáo doanh thu và trang giới thiệu công khai.
@@ -584,3 +585,7 @@ Hành vi chuyển hướng: chưa đăng nhập vào `/admin/*` → `/login`; sa
 
 - [`HUONGDAN.md`](./HUONGDAN.md) – cài đặt môi trường, thiết lập Supabase, chạy và triển khai
 - [`supabase/HUONG_DAN_SUPABASE.md`](./supabase/HUONG_DAN_SUPABASE.md) – hướng dẫn Supabase bản gốc
+
+# HoiAn-hotel
+Family Hotel Management System – A web-based hotel management platform built with React, Node.js, Supabase and AI chatbot integration.
+
